@@ -1,0 +1,5 @@
+name = "My Package"
+description = "One sentence on what it's for."
+license = "MIT"
+# The oldest version of Fluster it works in.
+fluster = "1.4"
