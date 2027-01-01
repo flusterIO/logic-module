@@ -1,6 +1,6 @@
-# My Package
+# Conundrum Logic Module Starter Template
 
-One sentence on what it's for.
+This is a simple starter template for the necessary file structure required to be used in Conundrum and Fluster.
 
 ## Install it in Fluster
 
@@ -13,9 +13,9 @@ Fluster saves its own copy, which works offline and syncs to your other devices.
 
 Once it's installed, press **Copy Import** on the package's page in Fluster, and paste that line into a `<Logic>` block. Then you can use these functions in the note:
 
-| Function | What it gives |
-| :--- | :--- |
-| `average(values)` | The average of a list of numbers. |
+| Function                            | What it gives                                                      |
+| :---------------------------------- | :----------------------------------------------------------------- |
+| `average(values)`                   | The average of a list of numbers.                                  |
 | `percent_error(measured, expected)` | How far a measurement is from the expected value, as a percentage. |
 
 ---
