@@ -1,4 +1,5 @@
 // Your package's functions. Once somebody has installed the package in Fluster, all their notes can use them.
+
 // The comment above a function is its description in Fluster's completions.
 
 /// The average of a list of numbers.
